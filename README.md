@@ -61,3 +61,7 @@ node main.ts --output out    # writes out/entry.png
 - Note: local Node is v24.22.1; `main.ts` uses only erasable TypeScript
   (plain imports, no enums/namespaces), so it also runs under Node 22.18+
   type stripping.
+
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/ghulamchaidar/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/ghulamchaidar/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
